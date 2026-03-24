@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nestra Website</title>
+    <!-- font awesome css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- aos css  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- swiper css  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./css/property.css" />
+  </head>
+
+  <body>
+    <!-- header section  -->
+    <header class="hdr-sec">
+      <div class="top-bar py-2">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <div class="top-left">
+            <i class="fa-solid fa-phone"></i> +8466-567-8899
+            <span class="top-left2">
+              <i class="fa-regular fa-envelope"></i> support@example.com
+            </span>
+          </div>
+
+          <div class="top-center" id="changingText">100% verified properties, no hidden cost</div>
+          <div class="top-right">
+            <span class="ms-3">Stores</span>
+            <span class="ms-3">Help</span>
+            <span class="ms-3">About</span>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+      <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+          <a
+            class="nav-logo"
+            href="#"
+           
+          >
+            NESTRA<span>.</span>
+          </a>
+
+          <!-- Toggle -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-lg-4">
+              <li class="nav-item">
+                <a class="nav-link active" href="./index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">ABOUT US</a>
+              </li>
+
+              <li>
+                <div class="dropdown">
+                  <a class="nav-link" href="./property.html">
+                    PROPERTIES<i class="fa-solid fa-angle-down"></i>
+                  </a>
+                  <div class="dropdown-content">
+                    <!-- <ul>
+                      <li><a class="nav-links" href="#">Buy</a></li>
+                      <li><a class="nav-links" href="#">Rent</a></li>
+                    </ul> -->
+                    <div class="property-box p-4">
+                      <ul class="list-unstyled m-0">
+                        <li>Luxury Apartments</li>
+                        <li>Villas & Bungalows</li>
+                        <li>Penthouse</li>
+                        <li>Waterfront Apartment</li>
+                        <li>Duplexes</li>
+                        <li>Ongoing Projects</li>
+                        <li>Row Houses</li>
+                        <li>Smart Homes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item"><a class="nav-link" href="./blog.html">BLOG</a></li>
+              <li class="nav-item"><a class="nav-link" href="./contact.html">CONTACT</a></li>
+            </ul>
+          </div>
+          <div class="nav-icons d-flex gap-3">
+            <a class="nav-icon" href=""
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-user"></i></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-heart"></i></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- banner section  -->
+    <section class="banner-sec">
+      <div class="container">
+        <h1>Properties</h1>
+
+        <div class="text-wrap d-flex justify-content-center">
+          <a href="#" class="text-link">Home</a>
+          <span class="text-box"></span>
+          <span class="text-current">Properties</span>
+          <span class="text-box"></span>
+          <span class="text-current">Luxury Apartments</span>
+        </div>
+      </div>
+    </section>
+    <!-- property section  -->
+    <section class="property-sec py-5">
+      <div class="container2">
+       
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="swiper propertySwiper">
+              <div class="swiper-wrapper">
+                <!-- card1 -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame7.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata|New Town</h4>
+                      <h5>Skyline Height - 3BHK Apartment</h5>
+                      <p>
+                        Spacious apartment with balcony, modular kitchen & easy
+                        metro access.
+                      </p>
+                      <span class="price"> 82.5L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- card2  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame8.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Bengaluru | Whitefield</h4>
+                      <h5>Palm Grove Villas - 4BHK Villa</h5>
+                      <p>
+                        Independent villa with private garden, club access &
+                        smart home features.
+                      </p>
+                      <span class="price"> 2.3Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- card3  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag-flat"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >FLAT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame9.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Pune | Hinjawadi</h4>
+                      <h5>Bliss Residency - 2BHK Flat</h5>
+                      <p>
+                        Perfect for young families, close to IT parks & schools.
+                      </p>
+                      <span class="price"> 65L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- card4  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame7.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata|New Town</h4>
+                      <h5>Skyline Height - 3BHK Apartment</h5>
+                      <p>
+                        Spacious apartment with balcony, modular kitchen & easy
+                        metro access.
+                      </p>
+                      <span class="price"> 82.5L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- card5  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame8.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Bengaluru | Whitefield</h4>
+                      <h5>Palm Grove Villas – 4BHK Villa</h5>
+                      <p>
+                        Independent villa with private garden, club access &
+                        smart home features.
+                      </p>
+                      <span class="price"> 2.3Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- RIGHT FILTER -->
+          <div class="col-lg-2">
+            <div class="filter-box">
+              <h4 class="search">Search</h4>
+                     <div class="search-wrapper">
+              <input type="text" placeholder="Search ..."/>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+             
+              <hr>
+              <h5 class="filter-text">Property Type</h5>
+              <ul class="filter-list">
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Apartments
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Villas
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Flats
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Penthouse
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i>Smart Homes
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Duplex
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Row Houses
+                </li>
+                <li class="list">
+                  <i class="fa-solid fa-arrow-right-long"></i> Waterfront
+                  Apartments
+                </li>
+              </ul>
+            <hr class="line2">
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="swiper propertySwiper">
+              <div class="swiper-wrapper">
+                <!-- card1  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >PENTHOUSE</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame10.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Hyderabad | Gachibowli</h4>
+                      <h5>Elite Residency - 4BHK Penthouse</h5>
+                      <p>
+                        Top-floor luxury penthouse with panoramic city views
+                        private terrace.
+                      </p>
+                      <span class="price"> 2.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame11.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata | Alipore</h4>
+                      <h5>Royal Crest - 4BHK Luxury Apartment</h5>
+
+                      <p>
+                        Ultra-premium apartment with skyline views, private
+                        lift, and concierge service.
+                      </p>
+                      <span class="price"> 3.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >SMART HOME</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame12.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Delhi NCR | Gurugram</h4>
+                      <h5>Urban Nest – 2BHK Smart Home</h5>
+                      <p>
+                        Fully automated apartment with IoT-enabled lighting &
+                        climate control.
+                      </p>
+                      <span class="price"> 95L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >PENTHOUSE</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame10.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Hyderabad | Gachibowli</h4>
+                      <h5>Elite Residency - 4BHK Penthouse</h5>
+                      <p>
+                        Top-floor luxury penthouse with panoramic city views
+                        private terrace.
+                      </p>
+                      <span class="price"> 2.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame11.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata | Alipore</h4>
+                      <h5>Royal Crest - 4BHK Luxury Apartment</h5>
+
+                      <p>
+                        Ultra-premium apartment with skyline views, private
+                        lift, and concierge service.
+                      </p>
+                      <span class="price"> 3.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT FILTER -->
+          <div class="col-lg-2">
+            <h5 class="filter-text">Price Range</h5>
+
+            <div class="filter-panel">
+              <span class="price-text">Price: 20L — 5 Cr</span>
+              <h4 class="filter">FILTER</h4>
+            </div>
+             <hr class="line3">
+            <h5 class="filter-text2">Property Status</h5>
+
+            <div class="status-card">
+              <div
+                class="building-img"
+                data-aos="zoom-in"
+                data-aos-duration="2000"
+              >
+                <img src="./assets/frame19.png" alt="" />
+              </div>
+              <div class="price-part">
+                <h6>For Sale</h6>
+                <p>₹ 1.15 Cr</p>
+              </div>
+            </div>
+
+            <div class="status-card">
+              <div
+                class="building-img"
+                data-aos="zoom-in"
+                data-aos-duration="2000"
+              >
+                <img src="./assets/frame20.png" alt="" />
+              </div>
+              <div class="price-part">
+                <h6>For Rent</h6>
+                <p>₹ 50 L</p>
+              </div>
+            </div>
+            <div class="status-card">
+              <div
+                class="building-img"
+                data-aos="zoom-in"
+                data-aos-duration="2000"
+              >
+                <img src="./assets/frame21.png" alt="" />
+              </div>
+              <div class="price-part">
+                <h6>For Rent</h6>
+                <p>₹ 50 L</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="swiper propertySwiper">
+              <div class="swiper-wrapper">
+                <!-- card1  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >DUPLEX</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame13.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Jaipur | Vaishali Nagar</h4>
+                      <h5>PinkCity Homes - 3BHK Duplex</h5>
+                      <p>
+                        Duplex home with premium wooden interiors & dedicated
+                        parking.
+                      </p>
+                      <span class="price"> 1.15 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >ROW HOUSE</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame14.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Ahmedabad | SG Highway</h4>
+                      <h5>Heritage Greens - 4BHK Row House</h5>
+                      <p>
+                        Spacious row house with garden-facing balcony &
+                        vastu-compliant design.
+                      </p>
+                      <span class="price"> 1.9 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame15.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Noida | Sector 150</h4>
+                      <h5>Green Arch - 3BHK Apartment</h5>
+                      <p>
+                        Eco-friendly apartment with solar-powered amenities &
+                        clubhouse access.
+                      </p>
+                      <span class="price">1.35 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >DUPLEX</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame13.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Jaipur | Vaishali Nagar</h4>
+                      <h5>PinkCity Homes - 3BHK Duplex</h5>
+                      <p>
+                        Duplex home with premium wooden interiors & dedicated
+                        parking.
+                      </p>
+                      <span class="price"> 1.15 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >ROW HOUSE</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame14.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Ahmedabad | SG Highway</h4>
+                      <h5>Heritage Greens - 4BHK Row House</h5>
+                      <p>
+                        Spacious row house with garden-facing balcony &
+                        vastu-compliant design.
+                      </p>
+                      <span class="price"> 1.9 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT FILTER -->
+          <div class="col-lg-2">
+            <div class="status-card">
+              <div
+                class="building-img"
+                data-aos="zoom-in"
+                data-aos-duration="2000"
+              >
+                <img src="./assets/frame22.png" alt="" />
+              </div>
+              <div class="price-part">
+                <h6>For Rent</h6>
+                <p>₹ 50 L</p>
+              </div>
+            </div>
+            <hr class="line4">
+            <div class="location">
+              <h5 class="filter-text3">Filter by Location</h5>
+
+              <ul class="location-list">
+                <li>
+                  <label> <input type="checkbox" /> Delhi</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> West Bengal</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Gujarat</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Kerala</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Arunachal Pradesh</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Mumbai</label>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-10">
+            <div class="swiper propertySwiper">
+              <div class="swiper-wrapper">
+                <!-- card1  -->
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame16.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Lucknow | Gomti Nagar</h4>
+                      <h5>Royal Residency – 4BHK Villa</h5>
+                      <p>
+                        Premium villa with private driveway, terrace garden &
+                        servant quarters.
+                      </p>
+                      <span class="price">1.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame17.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata | Salt Lake Sector V</h4>
+                      <h5>Metro View Heights - 2BHK Apartment</h5>
+                      <p>Modern apartment, rooftop garden, and gym access.</p>
+                      <span class="price">68L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >WATERFRONT APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame18.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kochi | Marine Drive</h4>
+                      <h5>Blue Horizon - Waterfront Apartment</h5>
+                      <p>
+                        Luxury apartment overlooking the backwaters, with
+                        infinity pool & gym.
+                      </p>
+                      <span class="price">2.4Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >VILLA</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame16.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Lucknow | Gomti Nagar</h4>
+                      <h5>Royal Residency – 4BHK Villa</h5>
+                      <p>
+                        Premium villa with private driveway, terrace garden &
+                        servant quarters.
+                      </p>
+                      <span class="price">1.8 Cr</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="property-card">
+                    <span
+                      class="tag"
+                      data-aos="zoom-in"
+                      data-aos-duration="1500"
+                      >APARTMENT</span
+                    >
+                    <div class="property-img">
+                      <img src="./assets/frame17.png" alt="" />
+                    </div>
+                    <div class="card-body">
+                      <h4>Kolkata | Salt Lake Sector V</h4>
+                      <h5>Metro View Heights - 2BHK Apartment</h5>
+                      <p>Modern apartment, rooftop garden, and gym access.</p>
+                      <span class="price">68L</span>
+                      <div class="card-btn">
+                        <a href="" class="btn-1">View Details</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-2">
+            <div class="location">
+              <hr>
+              <h5 class="filter-text3">Filter by Amenities</h5>
+
+              <ul class="amenities">
+                <li>
+                  <label> <input type="checkbox" /> Swimming Pool</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Gym</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Garden</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Parking</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" />24/7 Security</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Eco-Friendly</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" />Designer Interiors</label>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="pages d-flex justify-content-center align-items-center gap-3"
+        >
+          <a href="#" class="page-circle1">1</a>
+          <a href="#" class="page-circle2">2</a>
+          <a href="#" class="next">Next >></a>
+        </div>
+      </div>
+    </section>
+    <footer class="footer-sec">
+      <div class="container2">
+        <div class="newsletter text-center mb-5">
+          <p class="newsletter-tag">NEWSLETTER SIGNUP</p>
+          <p
+            class="newsletter-title"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          >
+            Sign up for exclusive offers from us
+        </p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" />
+            <button class="submit">
+              SUBSCRIBE <i class="fa-solid fa-arrow-right ms-1"></i>
+            </button>
+          </form>
+        </div>
+
+        <hr class="footer-line" />
+        <div class="row">
+          <div class="col-lg-3">
+            <p
+              class="footer-logo"
+              data-aos="flip-left"
+              data-aos-duration="2000"
+            >
+              NESTRA<span>.</span>
+          </p>
+            <p class="footer-text">
+              The Bathrooms hnice. is the leader of floor installation and
+              repair in the countrysed diam nonumy eirmod tempor invidunt ut
+              labore and efficient strategy.
+            </p>
+            <p class="footer-number">
+              <a class="footer-phone" href=""
+                ><i class="fa-solid fa-phone"></i
+              ></a>
+              + 1875 456 489
+            </p>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Our Properties</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Villas</a></li>
+              <li><a class="footer-links" href="">Flats</a></li>
+              <li><a class="footer-links" href="">Apartments</a></li>
+              <li><a class="footer-links" href="">Penthouses</a></li>
+              <li><a class="footer-links" href="">Smart Homes</a></li>
+              <li><a class="footer-links" href="">Duplexes</a></li>
+              <li><a class="footer-links" href="">Row Houses</a></li>
+              <li><a class="footer-links" href="">Waterfront Apartments</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Quick Links</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Home</a></li>
+              <li><a class="footer-links" href="">About Us</a></li>
+              <li><a class="footer-links" href="">Properties</a></li>
+              <li><a class="footer-links" href="">Blog</a></li>
+              <li><a class="footer-links" href="">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Contact</div>
+            <p class="footer-address">
+              2972 Westheimer Rd. Santa Ana, Illinois 85486
+            </p>
+            <p class="footer-email">support@example.com</p>
+
+            <div class="social-icons mt-3">
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"
+                ><i class="fa-brands fa-pinterest"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-line mt-4" />
+        <div class="footer-bottom">
+          <p class="text-center copyright">
+            © Copyright 2025 Nestra. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- aos js  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- bootstrap js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- swiper js  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- custom js  -->
+    <script src="./js/script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

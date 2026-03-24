@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nestra Website</title>
+    <!-- bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- font awesome css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- aos css  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- fancy box css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+    <!-- swiper css  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./css/about.css" />
+  </head>
+
+  <body>
+    
+    <!-- header section  -->
+    <header class="hdr-sec">
+      <div class="top-bar py-2">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <div class="top-left">
+            <i class="fa-solid fa-phone"></i> +8466-567-8899
+            <span class="top-left2">
+              <i class="fa-regular fa-envelope"></i> support@example.com
+            </span>
+          </div>
+
+          <div class="top-center" id="changingText">100% verified properties, no hidden cost</div>
+          <div class="top-right">
+            <span class="ms-3">Stores</span>
+            <span class="ms-3">Help</span>
+            <span class="ms-3">About</span>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+      <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+          <a
+            class="nav-logo"
+            href="#"
+          
+          >
+            NESTRA<span>.</span>
+          </a>
+
+          <!-- Toggle -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-lg-4">
+              <li class="nav-item">
+                <a class="nav-link active" href="./index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">ABOUT US</a>
+              </li>
+
+              <li>
+                <div class="dropdown">
+                  <a class="nav-link" href="./property.html">
+                    PROPERTIES<i class="fa-solid fa-angle-down"></i>
+                  </a>
+                  <div class="dropdown-content">
+                    <!-- <ul>
+                      <li><a class="nav-links" href="#">Buy</a></li>
+                      <li><a class="nav-links" href="#">Rent</a></li>
+                    </ul> -->
+                    <div class="property-box p-4">
+                      <ul class="list-unstyled m-0">
+                        <li>Luxury Apartments</li>
+                        <li>Villas & Bungalows</li>
+                        <li>Penthouse</li>
+                        <li>Waterfront Apartment</li>
+                        <li>Duplexes</li>
+                        <li>Ongoing Projects</li>
+                        <li>Row Houses</li>
+                        <li>Smart Homes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item"><a class="nav-link" href="./blog.html">BLOG</a></li>
+              <li class="nav-item"><a class="nav-link" href="./contact.html">CONTACT</a></li>
+            </ul>
+          </div>
+          <div class="nav-icons d-flex gap-3">
+            <a class="nav-icon" href=""
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-user"></i></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-heart"></i></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- banner section  -->
+    <section class="banner-sec">
+      <div class="container">
+        <h1>About Us</h1>
+        <div class="text-wrap d-flex justify-content-center">
+          <a href="#" class="text-link">Home</a>
+          <span class="text-box"></span>
+          <span class="text-current">About Us</span>
+        </div>
+      </div>
+    </section>
+    <!-- about section  -->
+    <section class="about-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="about-img1">
+              <img src="./assets/frame1.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-text">
+              <h3 class="title1">
+                Welcome To Company
+              </h3>
+              <h2 data-aos="fade-left" data-aos-duration="2000">
+                Turning Spaces into Homes, & <br />
+                Dreams into Reality
+              </h2>
+              <p>
+                To redefine the real estate experience through
+                innovation,integrity, and <br />
+                individuality — helping every customer, from families to
+                investors, find <br />
+                homes that match their lifestyle and aspirations.
+              </p>
+              <div class="about-btn">
+                <a class="btn-1" href=""
+                  >know-more
+                  <img class="arrow-box" src="./assets/arrow1.png" alt="" />
+                </a>
+              </div>
+            </div>
+            <div class="about-img2" data-aos="zoom-in" data-aos-duration="1000">
+              <img src="./assets/frame2.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- collection section  -->
+    <section class="collection-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="left-part">
+              <h3 class="title2">
+                Design Your Legacy
+              </h3>
+              <h2 data-aos="fade-right" data-aos-duration="2000">Experience Living, Redefined by Excellence</h2>
+              <div class="details-btn">
+                <a class="btn-2" href=""
+                  >view collections
+                  <img class="arrow-box" src="./assets/arrow1.png" alt="" />
+                </a>
+              </div>
+              <div class="left-img">
+                <a
+                  href="./assets/frame3.png"
+                  data-fancybox="collection"
+                  data-caption="Luxury Interior Design"
+                >
+                  <img src="./assets/frame3.png" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div
+              class="middle-img"
+              data-aos="zoom-out"
+              data-aos-duration="1500"
+            >
+              <a
+                href="./assets/frame4.png"
+                data-fancybox="collection"
+                data-caption="Modern Living Spaces"
+              >
+                <img src="./assets/frame4.png" alt="" />
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="right-img">
+              <a
+                href="./assets/frame5.png"
+                data-fancybox="collection"
+                data-caption="Elegant Architecture"
+              >
+                <img src="./assets/frame5.png" alt="" />
+              </a>
+            </div>
+            <p class="text-part">
+              From contemporary architecture to world-class amenities, our
+              developments embody refined living and timeless elegance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- advertisement section  -->
+    <section class="advertisement-sec">
+      <div class="advertisement-wrapper">
+        <div class="advertisement-track">
+          <div class="advertisement-content">
+            <h2>Homes built for life</h2>
+            <div class="star-img">
+              <img src="./assets/Asterisk.png" alt="star" />
+            </div>
+            <h2>Homes built for life</h2>
+          </div>
+          <div class="advertisement-content">
+            <h2>Homes built for life</h2>
+            <div class="star-img">
+              <img src="./assets/Asterisk.png" alt="star" />
+            </div>
+            <h2>Homes built for life</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- team section  -->
+    <section class="team-sec">
+      <div class="container2">
+        <h3 class="title3">Inspired by Iconic Spaces and Timeless Design</h3>
+        <h2  data-aos="zoom-in" data-aos-duration="2000">Inspired Thinking. Timeless Living.</h2>
+
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member1.png" alt="" />
+              </div>
+              <h4>John Portman</h4>
+              <h6>Designer</h6>
+            </div>
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member2.png" alt="" />
+              </div>
+              <h4>Alison Clutcher</h4>
+              <h6>Photographer</h6>
+            </div>
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member3.png" alt="" />
+              </div>
+              <h4>Peter Jefferson</h4>
+              <h6>Project manager</h6>
+            </div>
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member4.png" alt="" />
+              </div>
+              <h4>Julie Crawford</h4>
+              <h6>Architect</h6>
+            </div>
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member1.png" alt="" />
+              </div>
+              <h4>John Portman</h4>
+              <h6>Designer</h6>
+            </div>
+            <div class="swiper-slide">
+              <div class="member-img">
+                <img src="./assets/member2.png" alt="" />
+              </div>
+              <h4>Alison Clutcher</h4>
+              <h6>Photographer</h6>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+      </div>
+    </section>
+    <!-- photo section  -->
+    <section class="photo-sec">
+      <div class="container3"></div>
+    </section>
+    <!-- testimonial section  -->
+    <section class="testimonial-sec d-flex align-items-center">
+      <div class="container2">
+        <h3 class="testimonial-tag">Our Clients Say</h3>
+
+        <h2 class="testimonial-title mt-3" data-aos="zoom-in" data-aos-duration="2000">
+          Here's what our satisfied <br />
+          clients are saying
+        </h2>
+
+        <p class="testimonial-text mx-auto mt-3">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. It has been the industry's standard.
+        </p>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./assets/photographer.png" class="img1" alt="Client" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/Ellipse 7.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/photographer.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/Ellipse 10.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/ellipse8.png" class="img1" />
+            </div>
+          </div>
+          <div class="swiper-button-prev custom-prev"></div>
+          <div class="swiper-button-next custom-next"></div>
+
+          <div class="swiper-pagination"></div>
+        </div>
+        <!-- <div class="client-bio"> -->
+        <h4 class="client-name mt-3">Alison Clutcher</h4>
+        <span class="client-role">Photographer</span>
+        <!-- </div> -->
+      </div>
+    </section>
+    <!-- footer section  -->
+    <footer class="footer-sec">
+      <div class="container2">
+        <div class="newsletter text-center mb-5">
+          <p class="newsletter-tag">NEWSLETTER SIGNUP</p>
+          <p class="newsletter-title"  data-aos="zoom-in" data-aos-duration="2000">Sign up for exclusive offers from us</p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" />
+            <button class="submit">
+              SUBSCRIBE <i class="fa-solid fa-arrow-right ms-1"></i>
+            </button>
+          </form>
+        </div>
+
+        <hr class="footer-line" />
+        <div class="row">
+          <div class="col-lg-3">
+            <p class="footer-logo" data-aos="flip-left" data-aos-duration="2000">NESTRA<span>.</span></p>
+            <p class="footer-text">
+              The Bathrooms hnice. is the leader of floor installation and
+              repair in the countrysed diam nonumy eirmod tempor invidunt ut
+              labore and efficient strategy.
+            </p>
+            <p class="footer-number">
+              <a class="footer-phone" href=""
+                ><i class="fa-solid fa-phone"></i
+              ></a>
+              + 1875 456 489
+            </p>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Our Properties</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Villas</a></li>
+              <li><a class="footer-links" href="">Flats</a></li>
+              <li><a class="footer-links" href="">Apartments</a></li>
+              <li><a class="footer-links" href="">Penthouses</a></li>
+              <li><a class="footer-links" href="">Smart Homes</a></li>
+              <li><a class="footer-links" href="">Duplexes</a></li>
+              <li><a class="footer-links" href="">Row Houses</a></li>
+              <li><a class="footer-links" href="">Waterfront Apartments</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Quick Links</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Home</a></li>
+              <li><a class="footer-links" href="">About Us</a></li>
+              <li><a class="footer-links" href="">Properties</a></li>
+              <li><a class="footer-links" href="">Blog</a></li>
+              <li><a class="footer-links" href="">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Contact</div>
+            <p class="footer-address">
+              2972 Westheimer Rd. Santa Ana, Illinois 85486
+            </p>
+            <p class="footer-email">support@example.com</p>
+
+            <div class="social-icons mt-3">
+              <a href=""  data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href=""  data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href=""  data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-twitter"></i></a>
+              <a href=""  data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-line mt-4" />
+        <div class="footer-bottom">
+          <p class="text-center copyright">
+            © Copyright 2025 Nestra. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- aos js  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- bootstrap js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- swiper js  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- custom js  -->
+    <script src="./js/script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <!-- fancy box js  -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+  </body>
+</html>

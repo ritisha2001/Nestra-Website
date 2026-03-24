@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nestra Website</title>
+    <!-- bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- font awesome css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+     <!-- aos css  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+     <!-- fancy box css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+    <!-- swiper css  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./css/blog.css" />
+  </head>
+
+  <body>
+  
+    <!-- header section  -->
+    <header class="hdr-sec">
+      <div class="top-bar py-2">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <div class="top-left">
+            <i class="fa-solid fa-phone"></i> +8466-567-8899
+            <span class="top-left2">
+              <i class="fa-regular fa-envelope"></i> support@example.com
+            </span>
+          </div>
+
+          <div class="top-center" id="changingText">100% verified properties, no hidden cost</div>
+          <div class="top-right">
+            <span class="ms-3">Stores</span>
+            <span class="ms-3">Help</span>
+            <span class="ms-3">About</span>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+      <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+          <a class="nav-logo" href="#"> NESTRA<span>.</span> </a>
+
+          <!-- Toggle -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-lg-4">
+              <li class="nav-item">
+                <a class="nav-link active" href="./index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">ABOUT US</a>
+              </li>
+
+              <li>
+                <div class="dropdown">
+                  <a class="nav-link" href="./property.html">
+                    PROPERTIES<i class="fa-solid fa-angle-down"></i>
+                  </a>
+                  <div class="dropdown-content">
+                    <!-- <ul>
+                      <li><a class="nav-links" href="#">Buy</a></li>
+                      <li><a class="nav-links" href="#">Rent</a></li>
+                    </ul> -->
+                    <div class="property-box p-4">
+                      <ul class="list-unstyled m-0">
+                        <li>Luxury Apartments</li>
+                        <li>Villas & Bungalows</li>
+                        <li>Penthouse</li>
+                        <li>Waterfront Apartment</li>
+                        <li>Duplexes</li>
+                        <li>Ongoing Projects</li>
+                        <li>Row Houses</li>
+                        <li>Smart Homes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item"><a class="nav-link" href="./blog.html">BLOG</a></li>
+              <li class="nav-item"><a class="nav-link" href="./contact.html">CONTACT</a></li>
+            </ul>
+          </div>
+          <div class="nav-icons d-flex gap-3">
+            <a class="nav-icon" href=""
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-user"></i></a>
+            <a class="nav-icon" href=""><i class="fa-regular fa-heart"></i></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- banner section  -->
+    <section class="banner-sec">
+      <div class="container">
+        <h1>Blog</h1>
+      
+        <div class="text-wrap d-flex justify-content-center">
+          <a href="#" class="text-link">Home</a>
+          <span class="text-box"></span>
+          <span class="text-current">Blog</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame23.png" alt="" />
+              </div>
+              <h6 class="blog-meta">October 5, 2025 • BY ADMIN</h6>
+
+              <h3 class="blog-title">
+                The rise of luxury living in urban India
+              </h3>
+
+              <p class="blog-text">
+                India’s skyline is transforming with a new wave of luxury
+                residences redefining city living. From sky-high penthouses to
+                curated smart homes, modern buyers seek more than comfort — they
+                crave an experience. Explore the changing face of premium urban
+                real estate.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  VIEW MORE <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <h4 class="sidebar-title">Search Blog</h4>
+
+            <div class="search-wrapper">
+              <input type="text" placeholder="Search ..."/>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h4 class="sidebar-title2">Categories</h4>
+            <hr>
+            <div class="list">
+              <ul class="category-list">
+                <li>Apartments <span class="number">(30)</span></li>
+                <li>Villas <span class="number">(15)</span></li>
+                <li>Flats <span class="number">(22)</span></li>
+                <li>Penthouses <span class="number">(17)</span></li>
+                <li>Smart Homes <span class="number">(18)</span></li>
+                <li>Duplexes <span class="number">(20)</span></li>
+                <li>Row Houses <span class="number">(18)</span></li>
+                <li>Waterfront Apartment <span class="number">(10)</span></li>
+              </ul>
+            </div>
+            <div class="sidebar-block">
+              <h4 class="sidebar-title3">Recent Posts</h4>
+              <hr>
+              <div class="recent-post d-flex align-items-center">
+                <div class="sidebar-img" data-aos="zoom-in" data-aos-duration="1500">
+                  <img src="./assets/frame32.png" alt=""/>
+                </div>
+                <div class="recent-title">
+                  <span class="date">March 8, 2023</span>
+                  <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame24.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  READ ARTICLE <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="recent-post d-flex align-items-center">
+              <div class="sidebar-img" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="./assets/frame33.png" alt="" />
+              </div>
+              <div class="recent-title">
+                <span class="date">March 8, 2023</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </div>
+            <div class="recent-post d-flex align-items-center">
+              <div class="sidebar-img" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="./assets/frame34.png" alt="" />
+              </div>
+              <div class="recent-title">
+                <span class="date">March 8, 2023</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </div>
+            <div class="recent-post d-flex align-items-center">
+              <div class="sidebar-img" data-aos="zoom-in" data-aos-duration="1500">
+                <img src="./assets/frame35.png" alt="" />
+              </div>
+              <div class="recent-title">
+                <span class="date">March 8, 2023</span>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            
+            </div>
+            <hr class="recent-line">
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame25.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  VIEW PROJECT<i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- </div> -->
+          <div class="col-lg-4">
+             <h4 class="sidebar-title4">Gallery</h4>
+             <hr>
+            <div class="gallery-part">
+              <div class="gallery-item">
+                <a href="./assets/frame36.png" data-fancybox="gallery" data-caption="Image 1">
+                <img src="./assets/frame36.png" alt=""  class="img-fluid"/>
+                </a>
+                 <a href="./assets/frame37.png" data-fancybox="gallery" data-caption="Image 2">
+                <img src="./assets/frame37.png" alt=""  class="img-fluid" />
+                </a>
+                 <a href="./assets/frame38.png" data-fancybox="gallery" data-caption="Image 3">
+                <img src="./assets/frame38.png" alt=""  class="img-fluid"/>
+                </a>
+                 <a href="./assets/frame39.png" data-fancybox="gallery" data-caption="Image 4">
+                <img src="./assets/frame39.png" alt="" class="img-fluid" />
+                </a>
+              </div>
+              <div class="gallery-item">
+                 <a href="./assets/frame40.png" data-fancybox="gallery" data-caption="Image 5">
+                <img src="./assets/frame40.png" alt="" class="img-fluid" />
+                </a>
+                 <a href="./assets/frame41.png" data-fancybox="gallery" data-caption="Image 6">
+                <img src="./assets/frame41.png" alt="" class="img-fluid"/>
+                </a>
+                 <a href="./assets/frame42.png" data-fancybox="gallery" data-caption="Image 7">
+                <img src="./assets/frame42.png" alt=""  class="img-fluid"/>
+                </a>
+                 <a href="./assets/frame43.png" data-fancybox="gallery" data-caption="Image 8">
+                <img src="./assets/frame43.png" alt="" class="img-fluid"/>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame26.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  READ MORE<i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <h4 class="sidebar-title4">Tags</h4>
+            <hr>
+            <div class="facilities">
+              <ul class="amenities">
+                <li>
+                  <label> <input type="checkbox" /> Swimming Pool</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Gym</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Garden</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Parking</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" />24/7 Security</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" /> Eco-Friendly</label>
+                </li>
+                <li>
+                  <label> <input type="checkbox" />Designer Interiors</label>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame27.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  VIEW STORY <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame28.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  VIEW PROJECT<i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame29.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  EXPLORE DESIGN <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame30.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  READ INSIGHTS <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="blog-post">
+              <div class="blog-img">
+                <img src="./assets/frame31.png" alt="" />
+              </div>
+              <h6 class="blog-meta2">September 28, 2025 • BY DESIGN TEAM</h6>
+
+              <h3 class="blog-title">
+                Timeless Interiors Inspired by Global Architecture
+              </h3>
+
+              <p class="blog-text">
+                Discover the art of designing interiors that transcend time and
+                geography. Our projects borrow influences from Italian
+                minimalism, Japanese Zen, and Scandinavian simplicity — all
+                tailored to Indian elegance. Luxury, reimagined for the
+                discerning homeowner.
+              </p>
+              <div class="blog-btn">
+                <a href="#" class="btn-1">
+                  DISCOVER MORE <i class="fa-solid fa-arrow-right-long"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pages d-flex justify-content-center align-items-center gap-3">
+        <a href="#" class="page-circle1">1</a>
+        <a href="#" class="page-circle2">2</a>
+        <a href="#" class="next">Next >></a>
+      </div>
+    </section>
+         <footer class="footer-sec">
+      <div class="container2">
+        <div class="newsletter text-center mb-5">
+          <p class="newsletter-tag">NEWSLETTER SIGNUP</p>
+          <p class="newsletter-title" data-aos="zoom-in" data-aos-duration="2000">Sign up for exclusive offers from us</p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" />
+            <button class="submit">
+              SUBSCRIBE <i class="fa-solid fa-arrow-right ms-1"></i>
+            </button>
+          </form>
+        </div>
+
+        <hr class="footer-line" />
+        <div class="row">
+          <div class="col-lg-3">
+            <p class="footer-logo" data-aos="flip-left" data-aos-duration="2000">NESTRA<span>.</span></p>
+            <p class="footer-text">
+              The Bathrooms hnice. is the leader of floor installation and
+              repair in the countrysed diam nonumy eirmod tempor invidunt ut
+              labore and efficient strategy.
+            </p>
+            <p class="footer-number">
+              <a class="footer-phone" href=""
+                ><i class="fa-solid fa-phone"></i
+              ></a>
+              + 1875 456 489
+            </p>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Our Properties</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Villas</a></li>
+              <li><a class="footer-links" href="">Flats</a></li>
+              <li><a class="footer-links" href="">Apartments</a></li>
+              <li><a class="footer-links" href="">Penthouses</a></li>
+              <li><a class="footer-links" href="">Smart Homes</a></li>
+              <li><a class="footer-links" href="">Duplexes</a></li>
+              <li><a class="footer-links" href="">Row Houses</a></li>
+              <li><a class="footer-links" href="">Waterfront Apartments</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Quick Links</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Home</a></li>
+              <li><a class="footer-links" href="">About Us</a></li>
+              <li><a class="footer-links" href="">Properties</a></li>
+              <li><a class="footer-links" href="">Blog</a></li>
+              <li><a class="footer-links" href="">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Contact</div>
+            <p class="footer-address">
+              2972 Westheimer Rd. Santa Ana, Illinois 85486
+            </p>
+            <p class="footer-email">support@example.com</p>
+
+            <div class="social-icons mt-3">
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-twitter"></i></a>
+              <a href="" data-aos="zoom-out" data-aos-duration="1500"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-line" />
+        <div class="footer-bottom">
+          <p class="text-center copyright">
+            © Copyright 2025 Nestra. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+      <!-- aos js  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- bootstrap js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+      <!-- fancy box js  -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+    <!-- swiper js  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- custom js  -->
+    <script src="./js/script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nestra Website</title>
+    <!-- font awesome css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- aos css  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <!-- fancy box css  -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.css"
+    />
+    <!-- bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- swiper css  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      rel="stylesheet"
+    />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- header section  -->
+    <header class="hdr-sec">
+      <div class="top-bar py-2">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <div class="top-left">
+            <i class="fa-solid fa-phone"></i> +8466-567-8899
+            <span class="top-left2">
+              <i class="fa-regular fa-envelope"></i> support@example.com
+            </span>
+          </div>
+
+          <div class="top-center" id="changingText">100% verified properties, no hidden cost</div>
+          <div class="top-right">
+            <span class="ms-3">Stores</span>
+            <span class="ms-3">Help</span>
+            <span class="ms-3">About</span>
+          </div>
+        </div>
+      </div>
+      <!-- </div> -->
+      <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+          <a class="nav-logo" href="#"> NESTRA<span>.</span> </a>
+
+          <!-- Toggle -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav gap-lg-4">
+              <li class="nav-item">
+                <a class="nav-link active" href="./index.html">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">ABOUT US</a>
+              </li>
+
+              <li>
+                <div class="dropdown">
+                  <a class="nav-link" href="./property.html">
+                    PROPERTIES<i class="fa-solid fa-angle-down"></i>
+                  </a>
+                  <div class="dropdown-content">
+                    <div class="property-box p-4">
+                      <ul class="list-unstyled m-0">
+                        <li>Luxury Apartments</li>
+                        <li>Villas & Bungalows</li>
+                        <li>Penthouse</li>
+                        <li>Waterfront Apartment</li>
+                        <li>Duplexes</li>
+                        <li>Ongoing Projects</li>
+                        <li>Row Houses</li>
+                        <li>Smart Homes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="./blog.html">BLOG</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">CONTACT</a>
+              </li>
+            </ul>
+          </div>
+          <div class="nav-icons d-flex gap-3">
+            <a
+              class="nav-icon"
+              href=""
+              data-bs-toggle="modal"
+              data-bs-target="#searchModal"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></a>
+            <a
+              class="nav-icon"
+              href=""
+              data-bs-toggle="modal"
+              data-bs-target="#userModal"
+              ><i class="fa-regular fa-user"></i
+            ></a>
+            <a
+              class="nav-icon"
+              href=""
+              data-bs-toggle="modal"
+              data-bs-target="#wishlistModal"
+              ><i class="fa-regular fa-heart"></i
+            ></a>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- banner section  -->
+    <section class="banner-sec">
+      <div class="container">
+     <h1>
+  We deliver the <span id="word">ideal</span> home to you!
+</h1>
+        <p>
+          Without wasting time looking for a parking space. Jostling in queues,
+          frowning consultants and unloading.
+        </p>
+        <div class="banner-btn">
+          <a class="btn-1" href=""
+            >explore now
+            <img class="arrow-box" src="./assets/arrow1.png" alt="" />
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- category section  -->
+    <section class="category-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="box"></div>
+            <h3 class="title1">Shop By Category</h3>
+            <h2 class="property-title">
+              The properties you need for the look you want
+            </h2>
+          </div>
+          <div class="col-lg-6">
+            <p class="property-description">
+              Find beautifully designed properties that match your style and
+              needs. Explore our curated collection of luxury apartments, modern
+              villas, and prime plots — all handpicked for your dream lifestyle.
+            </p>
+          </div>
+        </div>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >01</span
+                >
+                <img src="./assets/appartments.png" />
+                <div class="content">
+                  <h4>Luxury</h4>
+                  <p>Apartments</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >02</span
+                >
+                <img src="./assets/villas.png" />
+                <div class="content">
+                  <h4>Villas</h4>
+                  <p>& Bungalows</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >03</span
+                >
+                <img src="./assets/penthouses.png" />
+                <div class="content">
+                  <h4>Penthouses</h4>
+                  <p>Projects</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >04</span
+                >
+                <img src="./assets/waterfront.png" />
+                <div class="content">
+                  <h4>Duplexes</h4>
+                  <p>Projects</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >05</span
+                >
+                <img src="./assets/duplexes.png" />
+                <div class="content">
+                  <h4>Duplexes</h4>
+                  <p>Projects</p>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="property-card">
+                <span class="count" data-aos="zoom-out" data-aos-duration="2000"
+                  >06</span
+                >
+                <img src="./assets/penthouses.png" />
+                <div class="content">
+                  <h4>Duplexes</h4>
+                  <p>Projects</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+        <div class="bottom-bar mt-4">
+          <a href="#" class="view-btn">
+            Sell All Properties
+            <img class="arrow-box" src="./assets/arrow1.png" alt="" />
+          </a>
+          <div class="line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- shape section  -->
+    <section class="shape-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="circle-wrapper">
+              <svg viewBox="0 0 200 200" class="circle-svg">
+                <defs>
+                  <path
+                    id="circlePath"
+                    d="
+          M 100,100
+          m -80,0
+          a 80,80 0 1,1 160,0
+          a 80,80 0 1,1 -160,0
+        "
+                  />
+                </defs>
+
+                <!-- Rotating Group -->
+                <g id="rotatingGroup" class="rotate">
+                  <circle
+                    cx="100"
+                    cy="100"
+                    r="90"
+                    fill="none"
+                    stroke="rgba(255,255,255,0.4)"
+                    stroke-width="1"
+                  />
+
+                  <text class="circle-text">
+                    <textPath href="#circlePath">
+                      TRANSPARENT PRICING • ZERO BOOKING CHARGES •
+                    </textPath>
+                  </text>
+                </g>
+              </svg>
+
+              <!-- Static Arrow -->
+              <div class="center-arrow" id="toggleRotate">↗</div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="text-part">
+              <h2>13</h2>
+              <h3>
+                Years of shaping
+                <span class="text1">bold new design</span>
+              </h3>
+            </div>
+          </div>
+          <h4 class="text-part2">
+            Discover thoughtful spaces made for daily living and work needs with
+            design solutions that fit every unique project vision
+          </h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- planning section  -->
+    <section class="planning-sec">
+      <div class="container2">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="planning-text">
+              <div class="box2"></div>
+              <h3 class="title2">Work Process</h3>
+              <h2>A step-by-step approach to finding your perfect home.</h2>
+            </div>
+            <div class="star-sec">
+              <img
+                src="./assets/Rotate.png"
+                alt=""
+                id="rotatingGroup"
+                class="rotate"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="planning-wrapper position-relative">
+              <span class="planning-line"></span>
+              <div class="planning-item d-flex align-items-start">
+                <div
+                  class="step-number"
+                  data-aos="flip-right"
+                  data-aos-duration="2000"
+                >
+                  01
+                </div>
+                <div class="step-dot"></div>
+                <div class="step-content">
+                  <h4>Initial Planning</h4>
+                  <p>
+                    We start by understanding your goals, location preferences,
+                    and budget to create a clear plan for your property search.
+                  </p>
+                </div>
+              </div>
+              <div class="planning-item d-flex align-items-start">
+                <div
+                  class="step-number"
+                  data-aos="flip-right"
+                  data-aos-duration="2000"
+                >
+                  02
+                </div>
+                <div class="step-dot"></div>
+                <div class="step-content">
+                  <h4>Property Exploration</h4>
+                  <p>
+                    Browse verified listings with visuals and tours. Compare
+                    options easily and make confident, transparent choices from
+                    home.
+                  </p>
+                </div>
+              </div>
+              <div class="planning-item d-flex align-items-start">
+                <div
+                  class="step-number"
+                  data-aos="flip-right"
+                  data-aos-duration="2000"
+                >
+                  03
+                </div>
+                <div class="step-dot"></div>
+                <div class="step-content">
+                  <h4>Site Visit</h4>
+                  <p>
+                    Experience your shortlisted properties in person with guided
+                    visits and on-site assistance from our experts.
+                  </p>
+                </div>
+              </div>
+              <div class="planning-item d-flex align-items-start">
+                <div
+                  class="step-number"
+                  data-aos="flip-right"
+                  data-aos-duration="2000"
+                >
+                  04
+                </div>
+                <div class="step-dot"></div>
+                <div class="step-content">
+                  <h4>Easy Handover</h4>
+                  <p>
+                    Finalize your purchase and complete all formalities
+                    effortlessly — we ensure a smooth and transparent ownership
+                    process.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- story section  -->
+    <section class="story-sec py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 position-relative">
+            <div class="story-img">
+              <img
+                src="./assets/buildingimg.jpg"
+                alt="Building"
+                class="img-fluid story-img"
+              />
+            </div>
+            <div class="quote-card">
+              <span class="quote-mark">
+                <i class="fa-solid fa-quote-right"></i>
+              </span>
+              <p>
+                At Nestra, our vision is to make home-buying transparent,
+                simple, and truly centered around people.
+              </p>
+              <hr />
+              <h5>Mr Charles</h5>
+              <small>CEO Nestra</small>
+            </div>
+          </div>
+          <div class="col-lg-6 text-light">
+            <div class="story-text">
+              <div class="box3"></div>
+              <h3 class="title3">Our Story</h3>
+
+              <h2 class="story-title mt-3">
+                Redefining real estate with integrity, innovation, and a
+                commitment to excellence.
+              </h2>
+
+              <p class="story-desc mt-3">
+                At Nestra, we simplify the journey of finding your perfect home.
+                We connect buyers with trusted developers and verified
+                properties that fit every lifestyle and budget. With
+                transparency, expert guidance, and a commitment to quality, we
+                make home-buying effortless and reliable — helping you find not
+                just a house, but a place to truly call home. Our mission is to
+                redefine real estate with trust, innovation, and genuine care
+                for our customers.
+              </p>
+
+              <h5 class="mt-4">Why Choose Nestra For Your Dream Home</h5>
+
+              <ul class="story-list mt-3">
+                <li>
+                  <i class="fa-solid fa-check"></i>No hidden costs, just honest
+                  and clear transactions.
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>Our professionals assist you
+                  from search to handover.
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>
+                  Every listing is carefully checked for authenticity and
+                  quality.
+                </li>
+                <li>
+                  <i class="fa-solid fa-check"></i>Enjoy a smooth, hassle-free
+                  property journey from start to finish.
+                </li>
+              </ul>
+              <div class="dots-img">
+                <img src="./assets/dots-img.png" alt="" />
+              </div>
+              <div class="line-img">
+                <img src="./assets/line.png" alt="" />
+              </div>
+              <div class="learn-btn">
+                <a href="#" class="secondary-btn mt-3">
+                  Learn More
+                  <img class="arrow-box2" src="./assets/arrow1.png" alt="" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- feature section  -->
+    <section class="feature-sec">
+      <div class="auto-scroll">
+        <div class="scroll-track">
+          <div class="feature-box">
+            <div class="tile-row">
+              <span class="line"></span>
+              <h5>Free shipping</h5>
+            </div>
+            <p>Free Shipping for orders over £130</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Money guarantee</h5>
+            </div>
+            <p>Within 30 days for an exchange.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Online support</h5>
+            </div>
+            <p>24 hours a day, 7 days a week</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Flexible payment</h5>
+            </div>
+            <p>Pay with multiple credit cards</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Free shipping</h5>
+            </div>
+            <p>Free Shipping for orders over £130</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Money guarantee</h5>
+            </div>
+            <p>Within 30 days for an exchange.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Online support</h5>
+            </div>
+            <p>24 hours a day, 7 days a week</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Flexible payment</h5>
+            </div>
+            <p>Pay with multiple credit cards</p>
+          </div>
+          <div class="feature-box">
+            <div class="title-row">
+              <span class="line"></span>
+              <h5>Online support</h5>
+            </div>
+            <p>24 hours a day, 7 days a week</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- advertisement section  -->
+    <section class="advertisement-sec">
+      <div class="advertisement-wrapper">
+        <div class="advertisement-track">
+          <div class="advertisement-content">
+            <h2>Homes built for life</h2>
+            <div class="star-img">
+              <img src="./assets/Asterisk.png" alt="star" />
+            </div>
+            <h2>Homes built for life</h2>
+          </div>
+          <div class="advertisement-content">
+            <h2>Homes built for life</h2>
+            <div class="star-img">
+              <img src="./assets/Asterisk.png" alt="star" />
+            </div>
+            <h2>Homes built for life</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- property section  -->
+    <section class="property-sec py-5">
+      <div class="container2">
+        <div class="row align-items-center">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <div class="box4"></div>
+            <h3 class="featured-tag">Featured Listings</h3>
+            <h2 class="section-title mt-3">Explore Our Top Properties!</h2>
+            <p class="section-text mt-3">
+              Discover our handpicked selection of premium homes, apartments,
+              and plots carefully chosen to match your style and budget. Your
+              next dream address is just a click away.
+            </p>
+            <div class="slider-arrows mt-4">
+              <a class="arrow-btn" id="prev"
+                ><i class="fa-solid fa-arrow-left-long"></i
+              ></a>
+              <a class="arrow-btn" id="next"
+                ><i class="fa-solid fa-arrow-right-long"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row g-4">
+              <!-- card1 -->
+              <div class="col-md-4">
+                <div class="property-card">
+                  <div class="card-img">
+                    <img
+                      src="./assets/property1.png"
+                      alt=""
+                      data-aos="zoom-in"
+                      data-aos-duration="2000"
+                    />
+                  </div>
+                  <div class="card-body text-center">
+                    <h4>Kolkata|New Town</h4>
+                    <h5>Skyline Height - 3BHK Apartment</h5>
+                    <p>
+                      Spacious apartment with balcony, modular kitchen & easy
+                      metro access.
+                    </p>
+                    <span class="price">₹ 82.5L</span>
+                    <a href="#" class="btn card-btn mt-3">VIEW DETAILS</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card2 -->
+              <div class="col-md-4">
+                <div class="property-card">
+                  <div class="card-img">
+                    <img
+                      src="./assets/property2.png"
+                      alt=""
+                      data-aos="zoom-in"
+                      data-aos-duration="2000"
+                    />
+                  </div>
+                  <div class="card-body text-center">
+                    <h4>Delhi NCR | Gurugram</h4>
+                    <h5>Urban Nest - 2BHK Smart Home</h5>
+                    <p>
+                      Fully automated apartment with IoT-enabled lighting &
+                      climate control.
+                    </p>
+                    <span class="price">₹ 95 L</span>
+                    <a href="#" class="btn card-btn mt-3">BOOK A VISIT</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- card3 -->
+              <div class="col-md-4">
+                <div class="property-card">
+                  <div class="card-img">
+                    <img
+                      src="./assets/property3.png"
+                      alt=""
+                      data-aos="zoom-in"
+                      data-aos-duration="2000"
+                    />
+                  </div>
+                  <div class="card-body text-center">
+                    <h4>Kolkata | Salt Lake Sector V</h4>
+                    <h5>Metro View Heights - 2BHK Apartment</h5>
+                    <p>
+                      Modern apartment with metro connectivity, rooftop garden &
+                      gym.
+                    </p>
+                    <span class="price">₹ 68 L</span>
+                    <a href="#" class="btn card-btn mt-3">GET QUOTE</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- company section  -->
+    <section class="company-sec">
+      <div class="container2">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="image-card">
+              <a href="./assets/building1.png" data-fancybox="gallery">
+                <img src="./assets/building1.png" alt="" />
+              </a>
+              <span class="shape1 shape-left"></span>
+            </div>
+            <p class="card-text">
+              We are a trusted real estate company helping families find their
+              dream homes. From luxury apartments to spacious villas, our
+              curated listings and expert guidance ensure you make the right
+              investment with confidence.
+            </p>
+            <div class="explore-btn">
+              <a class="btn-2" href=""
+                >explore now
+                <img src="./assets/arrow1.png" alt="" />
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="box5"></div>
+            <h3 class="welcome-text">Welcome to Our Company</h3>
+            <h2 class="card-title">We Build Homes,Not Just Houses</h2>
+            <div class="image-card">
+              <a href="./assets/building2.png" data-fancybox="gallery">
+                <img src="./assets/building2.png" alt="" />
+              </a>
+              <span class="shape2 shape-right"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- project section  -->
+    <section class="project-sec py-5">
+      <div class="container2">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <div class="box6"></div>
+            <h3 class="section-tag">Discover Our Projects</h3>
+            <h2 class="section-title mt-2">
+              Discover Your Dream Home Inspiration
+            </h2>
+          </div>
+          <div class="property-btn">
+            <a class="btn-3" href=""
+              >explore all properties
+              <img src="./assets/arrow1.png" alt="" />
+            </a>
+          </div>
+        </div>
+        <div class="row g-4">
+          <!-- card1 -->
+          <div class="col-lg-6">
+            <div class="property-card">
+              <div class="card-image">
+                <img
+                  src="./assets/apartment1.png"
+                  alt="Luxury Apartments"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+              </div>
+              <div class="card-content">
+                <h5>Luxury Apartments, Made Simple</h5>
+                <p>
+                  Find the perfect apartment in prime locations with our curated
+                  selection.
+                </p>
+                <div class="card-link">
+                  <a href="#" class="link1">
+                    Explore Listings
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- card2 -->
+          <div class="col-lg-6">
+            <div class="property-card">
+              <div class="card-image">
+                <img
+                  src="./assets/villa1.png"
+                  alt="Premium Villas"
+                  data-aos="zoom-in"
+                  data-aos-duration="2000"
+                />
+              </div>
+              <div class="card-content">
+                <h5>Premium Villas & Plots</h5>
+                <p>
+                  Browse spacious villas and ready-to-build plots designed for
+                  your lifestyle.
+                </p>
+                <div class="card-link">
+                  <a href="#" class="link1">
+                    View Properties <i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- testimonial section  -->
+    <section class="testimonial-sec d-flex align-items-center">
+      <div class="container2">
+        <h3 class="testimonial-tag">Our Clients Say</h3>
+
+        <h2
+          class="testimonial-title mt-3"
+          data-aos="zoom-in"
+          data-aos-duration="2000"
+        >
+          Here's what our satisfied <br />
+          clients are saying
+        </h2>
+
+        <p class="testimonial-text mx-auto mt-3">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. It has been the industry's standard.
+        </p>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./assets/photographer.png" class="img1" alt="Client" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/Ellipse 7.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/photographer.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/Ellipse 10.png" class="img1" />
+            </div>
+            <div class="swiper-slide">
+              <img src="./assets/ellipse8.png" class="img1" />
+            </div>
+          </div>
+          <div class="swiper-button-prev custom-prev"></div>
+          <div class="swiper-button-next custom-next"></div>
+
+          <div class="swiper-pagination"></div>
+        </div>
+        <div class="client-bio">
+          <h4 class="client-name mt-3">Alison Clutcher</h4>
+          <span class="client-role">Photographer</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- blog section  -->
+    <section class="blog-section">
+      <div class="container2">
+        <div class="box8"></div>
+        <h3 class="blog-tag">Our Latest News</h3>
+        <h2 class="blog-title">Latest articles directly from the blog</h2>
+
+        <!-- Swiper -->
+        <div class="swiper mt-4">
+          <div class="swiper-wrapper">
+            <!-- slide1 -->
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog1.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Timeless Interiors Inspired by Global Architecture</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- slide2 -->
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog2.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Investment Hotspots for Premium Properties in 2025</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- slide3 -->
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog3.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Timeless Interiors Inspired by Global Architecture</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- slide4 -->
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog1.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Timeless Interiors Inspired by Global Architecture</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- slide5 -->
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog2.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Timeless Interiors Inspired by Global Architecture</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img src="./assets/blog3.png" alt="" />
+                </div>
+                <p class="meta">September 28,2025 BY DESIGN TEAM</p>
+                <h4>Timeless Interiors Inspired by Global Architecture</h4>
+                <p class="desc">
+                  Discover the art of designing interiors that transcend time
+                  and geography. Our projects borrow influences from Italian
+                  minimalism, Japanese Zen, and Scandinavian simplicity — all
+                  tailored to Indian elegance. Luxury, reimagined for the
+                  discerning homeowner.
+                </p>
+                <div class="read-more">
+                  <a href="#" class="btn-5"
+                    >Read Article<i class="fa-solid fa-arrow-right-long"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-scrollbar"></div>
+        </div>
+      </div>
+    </section>
+    <!-- footer section  -->
+    <footer class="footer-sec">
+      <div class="container2">
+        <div class="newsletter text-center mb-5">
+          <p class="newsletter-tag">NEWSLETTER SIGNUP</p>
+          <p
+            class="newsletter-title"
+            data-aos="zoom-in"
+            data-aos-duration="2000"
+          >
+            Sign up for exclusive offers from us
+          </p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Your email" />
+            <button class="submit">
+              SUBSCRIBE <i class="fa-solid fa-arrow-right ms-1"></i>
+            </button>
+          </form>
+        </div>
+
+        <hr class="footer-line" />
+        <div class="row">
+          <div class="col-lg-3">
+            <p
+              class="footer-logo"
+              data-aos="flip-left"
+              data-aos-duration="2000"
+            >
+              NESTRA<span>.</span>
+            </p>
+            <p class="footer-text">
+              The Bathrooms hnice. is the leader of floor installation and
+              repair in the countrysed diam nonumy eirmod tempor invidunt ut
+              labore and efficient strategy.
+            </p>
+            <p class="footer-number">
+              <a class="footer-phone" href=""
+                ><i class="fa-solid fa-phone"></i
+              ></a>
+              + 1875 456 489
+            </p>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Our Properties</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Villas</a></li>
+              <li><a class="footer-links" href="">Flats</a></li>
+              <li><a class="footer-links" href="">Apartments</a></li>
+              <li><a class="footer-links" href="">Penthouses</a></li>
+              <li><a class="footer-links" href="">Smart Homes</a></li>
+              <li><a class="footer-links" href="">Duplexes</a></li>
+              <li><a class="footer-links" href="">Row Houses</a></li>
+              <li><a class="footer-links" href="">Waterfront Apartments</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Quick Links</div>
+            <ul class="footer-list">
+              <li><a class="footer-links" href="">Home</a></li>
+              <li><a class="footer-links" href="">About Us</a></li>
+              <li><a class="footer-links" href="">Properties</a></li>
+              <li><a class="footer-links" href="">Blog</a></li>
+              <li><a class="footer-links" href="">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title">Contact</div>
+            <p class="footer-address">
+              2972 Westheimer Rd. Santa Ana, Illinois 85486
+            </p>
+            <p class="footer-email">support@example.com</p>
+
+            <div
+              class="social-icons mt-3"
+              data-aos="zoom-out"
+              data-aos-duration="2000"
+            >
+              <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+              <a href=""><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="footer-line mt-4" />
+        <div class="footer-bottom">
+          <p class="text-center copyright">
+            © Copyright 2025 Nestra. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <div class="modal fade" id="searchModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Search here..."
+            autofocus
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="userModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <p class="mb-0">Login / Signup here</p>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="wishlistModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-4">
+          <p class="mb-0">Your wishlist is empty</p>
+        </div>
+      </div>
+    </div>
+    <!-- bootstrap js  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- aos js  -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- swiper js  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- custom js  -->
+    <script src="./js/script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <!-- fancy box js  -->
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+  </body>
+</html>
